@@ -1,0 +1,23 @@
+{
+  "id": "{{ID}}",
+  "topic": "{{TOPIC}}",
+  "type": "{{FILL: one type id from catalog/taxonomy.json}}",
+  "title": {
+    "en": "{{FILL: title in English}}",
+    "ko": "{{FILL: 한국어 제목}}"
+  },
+  "url": "{{FILL: address of the original}}",
+  "authors": [
+    "{{FILL: author name, or remove this line if unknown}}"
+  ],
+  "tags": [
+    "{{FILL: lowercase-kebab-case}}"
+  ],
+  "summary": {
+    "en": "{{FILL: one line in your own words}}",
+    "ko": "{{FILL: 직접 쓴 한 줄 요약}}"
+  },
+  "status": "listed",
+  "last_checked": "{{TODAY}}",
+  "added": "{{TODAY}}"
+}
