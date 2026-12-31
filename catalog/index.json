@@ -1,0 +1,416 @@
+{
+  "topics": [
+    {
+      "id": "ai-models",
+      "name": {
+        "en": "AI Models",
+        "ko": "AI 모델"
+      },
+      "description": {
+        "en": "Language, image, audio and video models, with their capabilities, limits and evaluations.",
+        "ko": "언어, 이미지, 음성, 영상 모델과 그 능력, 한계, 평가를 다룹니다."
+      },
+      "count": 0,
+      "pages": {
+        "en": "resources/ai-models/README.md",
+        "ko": "resources/ai-models/README.ko.md"
+      }
+    },
+    {
+      "id": "ai-agents",
+      "name": {
+        "en": "AI Agents",
+        "ko": "AI 에이전트"
+      },
+      "description": {
+        "en": "Agents that plan and use tools, how they are designed, and how several of them work together.",
+        "ko": "계획을 세우고 도구를 쓰는 에이전트의 설계와 여러 에이전트의 협업을 다룹니다."
+      },
+      "count": 0,
+      "pages": {
+        "en": "resources/ai-agents/README.md",
+        "ko": "resources/ai-agents/README.ko.md"
+      }
+    },
+    {
+      "id": "skills",
+      "name": {
+        "en": "Skills",
+        "ko": "스킬"
+      },
+      "description": {
+        "en": "Reusable instructions and procedures that teach an agent to do one kind of work.",
+        "ko": "에이전트에게 한 가지 일을 가르치는, 다시 쓸 수 있는 지침과 절차를 다룹니다."
+      },
+      "count": 0,
+      "pages": {
+        "en": "resources/skills/README.md",
+        "ko": "resources/skills/README.ko.md"
+      }
+    },
+    {
+      "id": "plugins-mcp",
+      "name": {
+        "en": "Plugins & MCP",
+        "ko": "플러그인과 MCP"
+      },
+      "description": {
+        "en": "Plugins, connectors and Model Context Protocol servers that link AI to other systems.",
+        "ko": "AI를 다른 시스템과 이어 주는 플러그인, 커넥터, MCP(Model Context Protocol) 서버를 다룹니다."
+      },
+      "count": 0,
+      "pages": {
+        "en": "resources/plugins-mcp/README.md",
+        "ko": "resources/plugins-mcp/README.ko.md"
+      }
+    },
+    {
+      "id": "context-memory",
+      "name": {
+        "en": "Context & Memory",
+        "ko": "컨텍스트와 메모리"
+      },
+      "description": {
+        "en": "Ways to choose what a model sees and to keep knowledge between sessions.",
+        "ko": "모델에게 무엇을 보여 줄지 고르는 방법과 세션이 바뀌어도 지식을 이어 가는 방법을 다룹니다."
+      },
+      "count": 0,
+      "pages": {
+        "en": "resources/context-memory/README.md",
+        "ko": "resources/context-memory/README.ko.md"
+      }
+    },
+    {
+      "id": "prompt-engineering",
+      "name": {
+        "en": "Prompt Engineering",
+        "ko": "프롬프트 엔지니어링"
+      },
+      "description": {
+        "en": "Ways to write, test and improve instructions for models.",
+        "ko": "모델에게 줄 지시를 쓰고 시험하고 다듬는 방법을 다룹니다."
+      },
+      "count": 0,
+      "pages": {
+        "en": "resources/prompt-engineering/README.md",
+        "ko": "resources/prompt-engineering/README.ko.md"
+      }
+    },
+    {
+      "id": "development",
+      "name": {
+        "en": "Development",
+        "ko": "개발"
+      },
+      "description": {
+        "en": "Software development practice, including coding with AI, testing, review and architecture.",
+        "ko": "AI를 활용한 코딩, 테스트, 리뷰, 설계를 비롯한 소프트웨어 개발 방법을 다룹니다."
+      },
+      "count": 0,
+      "pages": {
+        "en": "resources/development/README.md",
+        "ko": "resources/development/README.ko.md"
+      }
+    },
+    {
+      "id": "automation",
+      "name": {
+        "en": "Automation",
+        "ko": "자동화"
+      },
+      "description": {
+        "en": "Workflows, scheduled jobs and scripts that run with little or no supervision.",
+        "ko": "사람이 거의 지켜보지 않아도 돌아가는 워크플로, 예약 작업, 스크립트를 다룹니다."
+      },
+      "count": 0,
+      "pages": {
+        "en": "resources/automation/README.md",
+        "ko": "resources/automation/README.ko.md"
+      }
+    },
+    {
+      "id": "voice-audio",
+      "name": {
+        "en": "Voice & Audio",
+        "ko": "음성과 오디오"
+      },
+      "description": {
+        "en": "Speech recognition, speech synthesis, voice interfaces, music and sound.",
+        "ko": "음성 인식, 음성 합성, 음성 인터페이스, 음악과 소리를 다룹니다."
+      },
+      "count": 0,
+      "pages": {
+        "en": "resources/voice-audio/README.md",
+        "ko": "resources/voice-audio/README.ko.md"
+      }
+    },
+    {
+      "id": "knowledge-management",
+      "name": {
+        "en": "Knowledge Management",
+        "ko": "지식 관리"
+      },
+      "description": {
+        "en": "Ways to take notes, organize documents and find them again.",
+        "ko": "메모를 남기고 문서를 정리하고 다시 찾는 방법을 다룹니다."
+      },
+      "count": 0,
+      "pages": {
+        "en": "resources/knowledge-management/README.md",
+        "ko": "resources/knowledge-management/README.ko.md"
+      }
+    },
+    {
+      "id": "research",
+      "name": {
+        "en": "Research",
+        "ko": "연구"
+      },
+      "description": {
+        "en": "Papers, benchmarks, datasets and research methods that do not fit a single other topic.",
+        "ko": "다른 한 주제에만 넣기 어려운 논문, 벤치마크, 데이터셋, 연구 방법을 다룹니다."
+      },
+      "count": 0,
+      "pages": {
+        "en": "resources/research/README.md",
+        "ko": "resources/research/README.ko.md"
+      }
+    },
+    {
+      "id": "tools-websites",
+      "name": {
+        "en": "Tools & Websites",
+        "ko": "도구와 웹사이트"
+      },
+      "description": {
+        "en": "Useful apps, services and websites that do not fit a single other topic.",
+        "ko": "다른 한 주제에만 넣기 어려운 유용한 앱, 서비스, 웹사이트를 다룹니다."
+      },
+      "count": 0,
+      "pages": {
+        "en": "resources/tools-websites/README.md",
+        "ko": "resources/tools-websites/README.ko.md"
+      }
+    },
+    {
+      "id": "people-channels",
+      "name": {
+        "en": "People & Channels",
+        "ko": "사람과 채널"
+      },
+      "description": {
+        "en": "People, newsletters, podcasts and channels that are worth following.",
+        "ko": "꾸준히 살펴볼 만한 사람, 뉴스레터, 팟캐스트, 채널을 다룹니다."
+      },
+      "count": 0,
+      "pages": {
+        "en": "resources/people-channels/README.md",
+        "ko": "resources/people-channels/README.ko.md"
+      }
+    }
+  ],
+  "types": [
+    {
+      "id": "article",
+      "name": {
+        "en": "Article",
+        "ko": "글"
+      },
+      "description": {
+        "en": "A blog post, news story or essay.",
+        "ko": "블로그 글, 기사, 에세이입니다."
+      }
+    },
+    {
+      "id": "paper",
+      "name": {
+        "en": "Paper",
+        "ko": "논문"
+      },
+      "description": {
+        "en": "An academic paper, preprint or technical report.",
+        "ko": "학술 논문, 프리프린트, 기술 보고서입니다."
+      }
+    },
+    {
+      "id": "documentation",
+      "name": {
+        "en": "Documentation",
+        "ko": "문서"
+      },
+      "description": {
+        "en": "Official documentation, a guide or a specification.",
+        "ko": "공식 문서, 안내서, 명세입니다."
+      }
+    },
+    {
+      "id": "repository",
+      "name": {
+        "en": "Repository",
+        "ko": "저장소"
+      },
+      "description": {
+        "en": "A source code repository to read or build on.",
+        "ko": "읽거나 바탕으로 삼을 소스 코드 저장소입니다."
+      }
+    },
+    {
+      "id": "skill",
+      "name": {
+        "en": "Skill",
+        "ko": "스킬"
+      },
+      "description": {
+        "en": "An installable set of instructions for an agent.",
+        "ko": "에이전트에 설치해 쓰는 지침 묶음입니다."
+      }
+    },
+    {
+      "id": "plugin",
+      "name": {
+        "en": "Plugin",
+        "ko": "플러그인"
+      },
+      "description": {
+        "en": "An extension, connector or MCP server.",
+        "ko": "확장 기능, 커넥터, MCP 서버입니다."
+      }
+    },
+    {
+      "id": "tool",
+      "name": {
+        "en": "Tool",
+        "ko": "도구"
+      },
+      "description": {
+        "en": "An app, command or library to install or run.",
+        "ko": "설치하거나 실행해서 쓰는 앱, 명령, 라이브러리입니다."
+      }
+    },
+    {
+      "id": "model",
+      "name": {
+        "en": "Model",
+        "ko": "모델"
+      },
+      "description": {
+        "en": "An AI model or its model card.",
+        "ko": "AI 모델이나 그 모델 카드입니다."
+      }
+    },
+    {
+      "id": "website",
+      "name": {
+        "en": "Website",
+        "ko": "웹사이트"
+      },
+      "description": {
+        "en": "A site to visit as a whole, rather than one page.",
+        "ko": "한 페이지가 아니라 사이트 전체를 참고하는 곳입니다."
+      }
+    },
+    {
+      "id": "video",
+      "name": {
+        "en": "Video",
+        "ko": "영상"
+      },
+      "description": {
+        "en": "A single video or recorded talk.",
+        "ko": "영상 하나 또는 녹화된 발표입니다."
+      }
+    },
+    {
+      "id": "course",
+      "name": {
+        "en": "Course",
+        "ko": "강의"
+      },
+      "description": {
+        "en": "A series of lessons or a tutorial with several parts.",
+        "ko": "여러 차시로 이어지는 강의나 튜토리얼입니다."
+      }
+    },
+    {
+      "id": "review",
+      "name": {
+        "en": "Review",
+        "ko": "리뷰"
+      },
+      "description": {
+        "en": "An evaluation or comparison of other products or works.",
+        "ko": "다른 제품이나 자료를 평가하거나 비교한 글입니다."
+      }
+    },
+    {
+      "id": "person",
+      "name": {
+        "en": "Person",
+        "ko": "사람"
+      },
+      "description": {
+        "en": "Someone whose work is worth following.",
+        "ko": "활동을 꾸준히 살펴볼 만한 사람입니다."
+      }
+    },
+    {
+      "id": "channel",
+      "name": {
+        "en": "Channel",
+        "ko": "채널"
+      },
+      "description": {
+        "en": "A video channel, podcast, newsletter or community.",
+        "ko": "영상 채널, 팟캐스트, 뉴스레터, 커뮤니티입니다."
+      }
+    }
+  ],
+  "statuses": [
+    {
+      "id": "listed",
+      "name": {
+        "en": "Listed",
+        "ko": "담아 둠"
+      },
+      "description": {
+        "en": "It has been saved but not read yet.",
+        "ko": "담아 두었고 아직 읽지 않았습니다."
+      }
+    },
+    {
+      "id": "read",
+      "name": {
+        "en": "Read",
+        "ko": "읽음"
+      },
+      "description": {
+        "en": "It has been read.",
+        "ko": "읽었습니다."
+      }
+    },
+    {
+      "id": "tried",
+      "name": {
+        "en": "Tried",
+        "ko": "써 봄"
+      },
+      "description": {
+        "en": "It has been used in practice.",
+        "ko": "직접 써 보았습니다."
+      }
+    },
+    {
+      "id": "outdated",
+      "name": {
+        "en": "Outdated",
+        "ko": "권하지 않음"
+      },
+      "description": {
+        "en": "It is no longer recommended.",
+        "ko": "더는 권하지 않습니다."
+      }
+    }
+  ],
+  "resources": [],
+  "collections": []
+}

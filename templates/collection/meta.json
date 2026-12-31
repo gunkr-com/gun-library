@@ -1,0 +1,15 @@
+{
+  "id": "{{ID}}",
+  "title": {
+    "en": "{{FILL: title in English}}",
+    "ko": "{{FILL: 한국어 제목}}"
+  },
+  "summary": {
+    "en": "{{FILL: one line in your own words}}",
+    "ko": "{{FILL: 직접 쓴 한 줄 요약}}"
+  },
+  "resources": [
+    "{{FILL: id of a resource that is already in the library}}"
+  ],
+  "added": "{{TODAY}}"
+}

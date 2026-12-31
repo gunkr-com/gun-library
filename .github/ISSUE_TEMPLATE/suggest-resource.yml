@@ -1,0 +1,83 @@
+name: Suggest a resource / 자료 제안
+description: Suggest something for the library in English or Korean. / 영어나 한국어 중 편한 언어로 자료를 제안해 주세요.
+title: "Suggest / 제안: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        You can write in one language. The other language is added when the resource is accepted.
+        Write in your own words and do not paste the original text. Issues are public, so leave out private information.
+
+        한 언어로만 써도 됩니다. 자료를 받아들일 때 다른 언어를 채웁니다.
+        원문을 붙여 넣지 말고 직접 쓴 문장으로 적어 주세요. 이슈는 누구나 볼 수 있으니 개인 정보는 쓰지 마세요.
+  - type: input
+    id: url
+    attributes:
+      label: Original address / 원본 주소
+      placeholder: https://
+    validations:
+      required: true
+  - type: input
+    id: title
+    attributes:
+      label: Title / 제목
+    validations:
+      required: true
+  - type: dropdown
+    id: topic
+    attributes:
+      label: Topic / 주제
+      options:
+        - AI Models / AI 모델
+        - AI Agents / AI 에이전트
+        - Skills / 스킬
+        - Plugins & MCP / 플러그인과 MCP
+        - Context & Memory / 컨텍스트와 메모리
+        - Prompt Engineering / 프롬프트 엔지니어링
+        - Development / 개발
+        - Automation / 자동화
+        - Voice & Audio / 음성과 오디오
+        - Knowledge Management / 지식 관리
+        - Research / 연구
+        - Tools & Websites / 도구와 웹사이트
+        - People & Channels / 사람과 채널
+    validations:
+      required: true
+  - type: dropdown
+    id: type
+    attributes:
+      label: Type / 종류
+      options:
+        - Article / 글
+        - Paper / 논문
+        - Documentation / 문서
+        - Repository / 저장소
+        - Skill / 스킬
+        - Plugin / 플러그인
+        - Tool / 도구
+        - Model / 모델
+        - Website / 웹사이트
+        - Video / 영상
+        - Course / 강의
+        - Review / 리뷰
+        - Person / 사람
+        - Channel / 채널
+    validations:
+      required: true
+  - type: textarea
+    id: reason
+    attributes:
+      label: Why it is useful / 왜 유용한가
+      description: Say what it covers and when someone should open it. / 무엇을 다루고 언제 열어 보면 좋은지 적어 주세요.
+    validations:
+      required: true
+  - type: dropdown
+    id: checked
+    attributes:
+      label: How far did you check it? / 어디까지 확인했나요?
+      options:
+        - I have not read it yet / 아직 읽지 않았습니다
+        - I read it / 읽었습니다
+        - I tried it / 직접 써 보았습니다
+    validations:
+      required: true
