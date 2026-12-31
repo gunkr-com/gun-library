@@ -1,0 +1,27 @@
+{
+  "id": "open-code-review",
+  "topic": "development",
+  "type": "tool",
+  "title": {
+    "en": "Open Code Review",
+    "ko": "Open Code Review"
+  },
+  "url": "https://github.com/alibaba/open-code-review",
+  "authors": [
+    "Alibaba"
+  ],
+  "tags": [
+    "code-review",
+    "claude-code",
+    "codex",
+    "ci",
+    "agent-design"
+  ],
+  "summary": {
+    "en": "A code review command from Alibaba in which ordinary code picks the files and rules, and a model judges the changes.",
+    "ko": "검토할 파일과 규칙은 일반 프로그램이 고르고 변경 내용의 판단은 모델이 맡는, Alibaba의 코드 리뷰 명령줄 도구입니다."
+  },
+  "status": "read",
+  "last_checked": "2026-12-30",
+  "added": "2026-12-30"
+}

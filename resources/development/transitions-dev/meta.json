@@ -1,0 +1,27 @@
+{
+  "id": "transitions-dev",
+  "topic": "development",
+  "type": "tool",
+  "title": {
+    "en": "Transitions.dev",
+    "ko": "Transitions.dev"
+  },
+  "url": "https://github.com/Jakubantalik/transitions.dev",
+  "authors": [
+    "Jakub Antalik"
+  ],
+  "tags": [
+    "animation",
+    "css",
+    "react",
+    "frontend",
+    "agent-skills"
+  ],
+  "summary": {
+    "en": "Ready-to-copy interface transitions in CSS and React, with skills that teach a coding agent when and how to use them.",
+    "ko": "바로 복사해 쓰는 CSS·React 화면 전환 효과와, 언제 어떻게 쓸지 코딩 에이전트에게 가르치는 스킬을 함께 제공합니다."
+  },
+  "status": "read",
+  "last_checked": "2026-12-30",
+  "added": "2026-12-30"
+}

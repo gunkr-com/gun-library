@@ -42,7 +42,7 @@
         "en": "Reusable instructions and procedures that teach an agent to do one kind of work.",
         "ko": "에이전트에게 한 가지 일을 가르치는, 다시 쓸 수 있는 지침과 절차를 다룹니다."
       },
-      "count": 0,
+      "count": 2,
       "pages": {
         "en": "resources/skills/README.md",
         "ko": "resources/skills/README.ko.md"
@@ -74,7 +74,7 @@
         "en": "Ways to choose what a model sees and to keep knowledge between sessions.",
         "ko": "모델에게 무엇을 보여 줄지 고르는 방법과 세션이 바뀌어도 지식을 이어 가는 방법을 다룹니다."
       },
-      "count": 0,
+      "count": 2,
       "pages": {
         "en": "resources/context-memory/README.md",
         "ko": "resources/context-memory/README.ko.md"
@@ -106,7 +106,7 @@
         "en": "Software development practice, including coding with AI, testing, review and architecture.",
         "ko": "AI를 활용한 코딩, 테스트, 리뷰, 설계를 비롯한 소프트웨어 개발 방법을 다룹니다."
       },
-      "count": 0,
+      "count": 2,
       "pages": {
         "en": "resources/development/README.md",
         "ko": "resources/development/README.ko.md"
@@ -122,7 +122,7 @@
         "en": "Workflows, scheduled jobs and scripts that run with little or no supervision.",
         "ko": "사람이 거의 지켜보지 않아도 돌아가는 워크플로, 예약 작업, 스크립트를 다룹니다."
       },
-      "count": 0,
+      "count": 2,
       "pages": {
         "en": "resources/automation/README.md",
         "ko": "resources/automation/README.ko.md"
@@ -411,6 +411,255 @@
       }
     }
   ],
-  "resources": [],
+  "resources": [
+    {
+      "id": "gemini-demolab",
+      "topic": "skills",
+      "type": "skill",
+      "title": {
+        "en": "Gemini DemoLab",
+        "ko": "Gemini DemoLab"
+      },
+      "url": "https://github.com/google-gemini/demolab",
+      "authors": [
+        "Google Gemini team"
+      ],
+      "tags": [
+        "agent-skills",
+        "frontend",
+        "design",
+        "deep-research",
+        "data-visualization"
+      ],
+      "summary": {
+        "en": "Four agent skills from Google's Gemini team for research, charts, web design and scroll-driven pages.",
+        "ko": "자료 조사, 도표, 웹 디자인, 스크롤 연출을 다루는 Google Gemini 팀의 에이전트 스킬 네 가지입니다."
+      },
+      "status": "read",
+      "last_checked": "2026-12-30",
+      "added": "2026-12-30",
+      "pages": {
+        "en": "resources/skills/gemini-demolab/README.md",
+        "ko": "resources/skills/gemini-demolab/README.ko.md"
+      }
+    },
+    {
+      "id": "nanolize",
+      "topic": "skills",
+      "type": "skill",
+      "title": {
+        "en": "nanolize and Nano Code2Video",
+        "ko": "nanolize와 Nano Code2Video"
+      },
+      "url": "https://github.com/NVlabs/nanolize",
+      "authors": [
+        "NVIDIA Research"
+      ],
+      "tags": [
+        "agent-skills",
+        "code-simplification",
+        "code-to-video",
+        "blender",
+        "refactoring"
+      ],
+      "summary": {
+        "en": "Skills and tools from NVIDIA Research that help agents write less code, simplify a repository, or make a film from code.",
+        "ko": "에이전트가 코드를 더 적게 쓰고, 저장소를 단순하게 고치고, 코드로 영상을 만들도록 돕는 NVIDIA 연구팀의 스킬과 도구입니다."
+      },
+      "status": "read",
+      "last_checked": "2026-12-30",
+      "added": "2026-12-30",
+      "pages": {
+        "en": "resources/skills/nanolize/README.md",
+        "ko": "resources/skills/nanolize/README.ko.md"
+      }
+    },
+    {
+      "id": "agent-memory",
+      "topic": "context-memory",
+      "type": "tool",
+      "title": {
+        "en": "agent-memory",
+        "ko": "agent-memory"
+      },
+      "url": "https://github.com/tigerless-labs/agent-memory",
+      "authors": [
+        "Tigerless Labs"
+      ],
+      "tags": [
+        "claude-code",
+        "codex",
+        "long-term-memory",
+        "markdown",
+        "local-first"
+      ],
+      "summary": {
+        "en": "A long-term memory store in plain Markdown that Claude Code, Codex and other command-line agents can share.",
+        "ko": "Claude Code와 Codex를 비롯한 명령줄 에이전트가 함께 쓰는, 마크다운 파일 기반의 장기 기억 저장소입니다."
+      },
+      "status": "read",
+      "last_checked": "2026-12-30",
+      "added": "2026-12-30",
+      "pages": {
+        "en": "resources/context-memory/agent-memory/README.md",
+        "ko": "resources/context-memory/agent-memory/README.ko.md"
+      }
+    },
+    {
+      "id": "cost-xray",
+      "topic": "context-memory",
+      "type": "tool",
+      "title": {
+        "en": "cost-xray",
+        "ko": "cost-xray"
+      },
+      "url": "https://github.com/tigerless-labs/cost-xray",
+      "authors": [
+        "Tigerless Labs"
+      ],
+      "tags": [
+        "claude-code",
+        "codex",
+        "context-window",
+        "token-usage",
+        "mcp"
+      ],
+      "summary": {
+        "en": "A local proxy and terminal dashboard that shows which tools, MCP servers and messages fill each Claude Code or Codex request, and what each part costs.",
+        "ko": "Claude Code와 Codex가 보내는 요청을 로컬 프록시로 읽어, 도구, MCP 서버, 메시지가 토큰과 비용을 얼마나 차지하는지 터미널 화면에 보여 줍니다."
+      },
+      "status": "read",
+      "last_checked": "2026-12-30",
+      "added": "2026-12-30",
+      "pages": {
+        "en": "resources/context-memory/cost-xray/README.md",
+        "ko": "resources/context-memory/cost-xray/README.ko.md"
+      }
+    },
+    {
+      "id": "open-code-review",
+      "topic": "development",
+      "type": "tool",
+      "title": {
+        "en": "Open Code Review",
+        "ko": "Open Code Review"
+      },
+      "url": "https://github.com/alibaba/open-code-review",
+      "authors": [
+        "Alibaba"
+      ],
+      "tags": [
+        "code-review",
+        "claude-code",
+        "codex",
+        "ci",
+        "agent-design"
+      ],
+      "summary": {
+        "en": "A code review command from Alibaba in which ordinary code picks the files and rules, and a model judges the changes.",
+        "ko": "검토할 파일과 규칙은 일반 프로그램이 고르고 변경 내용의 판단은 모델이 맡는, Alibaba의 코드 리뷰 명령줄 도구입니다."
+      },
+      "status": "read",
+      "last_checked": "2026-12-30",
+      "added": "2026-12-30",
+      "pages": {
+        "en": "resources/development/open-code-review/README.md",
+        "ko": "resources/development/open-code-review/README.ko.md"
+      }
+    },
+    {
+      "id": "transitions-dev",
+      "topic": "development",
+      "type": "tool",
+      "title": {
+        "en": "Transitions.dev",
+        "ko": "Transitions.dev"
+      },
+      "url": "https://github.com/Jakubantalik/transitions.dev",
+      "authors": [
+        "Jakub Antalik"
+      ],
+      "tags": [
+        "animation",
+        "css",
+        "react",
+        "frontend",
+        "agent-skills"
+      ],
+      "summary": {
+        "en": "Ready-to-copy interface transitions in CSS and React, with skills that teach a coding agent when and how to use them.",
+        "ko": "바로 복사해 쓰는 CSS·React 화면 전환 효과와, 언제 어떻게 쓸지 코딩 에이전트에게 가르치는 스킬을 함께 제공합니다."
+      },
+      "status": "read",
+      "last_checked": "2026-12-30",
+      "added": "2026-12-30",
+      "pages": {
+        "en": "resources/development/transitions-dev/README.md",
+        "ko": "resources/development/transitions-dev/README.ko.md"
+      }
+    },
+    {
+      "id": "obscura",
+      "topic": "automation",
+      "type": "tool",
+      "title": {
+        "en": "Obscura",
+        "ko": "Obscura"
+      },
+      "url": "https://github.com/h4ckf0r0day/obscura",
+      "authors": [
+        "h4ckf0r0day"
+      ],
+      "tags": [
+        "headless-browser",
+        "web-scraping",
+        "browser-automation",
+        "mcp",
+        "rust"
+      ],
+      "summary": {
+        "en": "A headless browser engine written in Rust that agents can drive through Playwright, Puppeteer or MCP without Chrome.",
+        "ko": "Chrome 없이 Playwright, Puppeteer, MCP로 에이전트가 조작할 수 있는, Rust로 만든 헤드리스 브라우저 엔진입니다."
+      },
+      "status": "read",
+      "last_checked": "2026-12-30",
+      "added": "2026-12-30",
+      "pages": {
+        "en": "resources/automation/obscura/README.md",
+        "ko": "resources/automation/obscura/README.ko.md"
+      }
+    },
+    {
+      "id": "reverse-api-engineer",
+      "topic": "automation",
+      "type": "tool",
+      "title": {
+        "en": "Reverse API Engineer",
+        "ko": "Reverse API Engineer"
+      },
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "authors": [
+        "kalil0321"
+      ],
+      "tags": [
+        "web-scraping",
+        "api-client",
+        "browser-automation",
+        "claude-code",
+        "codex"
+      ],
+      "summary": {
+        "en": "A command-line tool that watches a website's own requests and has an agent write a reusable API client from them.",
+        "ko": "웹사이트가 주고받는 요청을 살펴본 뒤, 에이전트가 다시 쓸 수 있는 API 클라이언트 코드를 작성하게 하는 명령줄 도구입니다."
+      },
+      "status": "read",
+      "last_checked": "2026-12-30",
+      "added": "2026-12-30",
+      "pages": {
+        "en": "resources/automation/reverse-api-engineer/README.md",
+        "ko": "resources/automation/reverse-api-engineer/README.ko.md"
+      }
+    }
+  ],
   "collections": []
 }

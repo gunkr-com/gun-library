@@ -7,7 +7,7 @@ Gun Library is a collection of reference material on AI and software development
 - **Find something:** choose a [topic](#topics), open a [collection](collections/README.md), or [search from the command line](#search).
 - **Add something:** follow the [contribution guide](CONTRIBUTING.md), or [suggest it in an issue](https://github.com/gunkr-com/gun-library/issues/new?template=suggest-resource.yml).
 
-Version 0.1.0 opens with the structure in place and 0 resources. The [resource list](resources/README.md) always shows the current count.
+The [resource list](resources/README.md) always shows what the library holds and the current count.
 
 ## Topics
 

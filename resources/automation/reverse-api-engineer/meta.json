@@ -1,0 +1,27 @@
+{
+  "id": "reverse-api-engineer",
+  "topic": "automation",
+  "type": "tool",
+  "title": {
+    "en": "Reverse API Engineer",
+    "ko": "Reverse API Engineer"
+  },
+  "url": "https://github.com/kalil0321/reverse-api-engineer",
+  "authors": [
+    "kalil0321"
+  ],
+  "tags": [
+    "web-scraping",
+    "api-client",
+    "browser-automation",
+    "claude-code",
+    "codex"
+  ],
+  "summary": {
+    "en": "A command-line tool that watches a website's own requests and has an agent write a reusable API client from them.",
+    "ko": "웹사이트가 주고받는 요청을 살펴본 뒤, 에이전트가 다시 쓸 수 있는 API 클라이언트 코드를 작성하게 하는 명령줄 도구입니다."
+  },
+  "status": "read",
+  "last_checked": "2026-12-30",
+  "added": "2026-12-30"
+}

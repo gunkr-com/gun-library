@@ -1,0 +1,27 @@
+{
+  "id": "cost-xray",
+  "topic": "context-memory",
+  "type": "tool",
+  "title": {
+    "en": "cost-xray",
+    "ko": "cost-xray"
+  },
+  "url": "https://github.com/tigerless-labs/cost-xray",
+  "authors": [
+    "Tigerless Labs"
+  ],
+  "tags": [
+    "claude-code",
+    "codex",
+    "context-window",
+    "token-usage",
+    "mcp"
+  ],
+  "summary": {
+    "en": "A local proxy and terminal dashboard that shows which tools, MCP servers and messages fill each Claude Code or Codex request, and what each part costs.",
+    "ko": "Claude Code와 Codex가 보내는 요청을 로컬 프록시로 읽어, 도구, MCP 서버, 메시지가 토큰과 비용을 얼마나 차지하는지 터미널 화면에 보여 줍니다."
+  },
+  "status": "read",
+  "last_checked": "2026-12-30",
+  "added": "2026-12-30"
+}

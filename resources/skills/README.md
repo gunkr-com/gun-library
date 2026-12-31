@@ -6,4 +6,9 @@
 
 Reusable instructions and procedures that teach an agent to do one kind of work.
 
-This topic has no resources yet. [Read how to add one](../../CONTRIBUTING.md#add-a-resource).
+There are 2 resources.
+
+| Title | Type | Summary | Tags | Status | Last checked |
+| --- | --- | --- | --- | --- | --- |
+| [Gemini DemoLab](gemini-demolab/README.md) ([source](https://github.com/google-gemini/demolab)) | Skill | Four agent skills from Google's Gemini team for research, charts, web design and scroll-driven pages. | `agent-skills`, `frontend`, `design`, `deep-research`, `data-visualization` | Read | 2026-12-30 |
+| [nanolize and Nano Code2Video](nanolize/README.md) ([source](https://github.com/NVlabs/nanolize)) | Skill | Skills and tools from NVIDIA Research that help agents write less code, simplify a repository, or make a film from code. | `agent-skills`, `code-simplification`, `code-to-video`, `blender`, `refactoring` | Read | 2026-12-30 |

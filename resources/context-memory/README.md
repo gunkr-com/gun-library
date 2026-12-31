@@ -6,4 +6,9 @@
 
 Ways to choose what a model sees and to keep knowledge between sessions.
 
-This topic has no resources yet. [Read how to add one](../../CONTRIBUTING.md#add-a-resource).
+There are 2 resources.
+
+| Title | Type | Summary | Tags | Status | Last checked |
+| --- | --- | --- | --- | --- | --- |
+| [agent-memory](agent-memory/README.md) ([source](https://github.com/tigerless-labs/agent-memory)) | Tool | A long-term memory store in plain Markdown that Claude Code, Codex and other command-line agents can share. | `claude-code`, `codex`, `long-term-memory`, `markdown`, `local-first` | Read | 2026-12-30 |
+| [cost-xray](cost-xray/README.md) ([source](https://github.com/tigerless-labs/cost-xray)) | Tool | A local proxy and terminal dashboard that shows which tools, MCP servers and messages fill each Claude Code or Codex request, and what each part costs. | `claude-code`, `codex`, `context-window`, `token-usage`, `mcp` | Read | 2026-12-30 |

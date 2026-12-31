@@ -1,0 +1,27 @@
+{
+  "id": "nanolize",
+  "topic": "skills",
+  "type": "skill",
+  "title": {
+    "en": "nanolize and Nano Code2Video",
+    "ko": "nanolize와 Nano Code2Video"
+  },
+  "url": "https://github.com/NVlabs/nanolize",
+  "authors": [
+    "NVIDIA Research"
+  ],
+  "tags": [
+    "agent-skills",
+    "code-simplification",
+    "code-to-video",
+    "blender",
+    "refactoring"
+  ],
+  "summary": {
+    "en": "Skills and tools from NVIDIA Research that help agents write less code, simplify a repository, or make a film from code.",
+    "ko": "에이전트가 코드를 더 적게 쓰고, 저장소를 단순하게 고치고, 코드로 영상을 만들도록 돕는 NVIDIA 연구팀의 스킬과 도구입니다."
+  },
+  "status": "read",
+  "last_checked": "2026-12-30",
+  "added": "2026-12-30"
+}
