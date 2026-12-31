@@ -1,0 +1,27 @@
+{
+  "id": "agent-memory",
+  "topic": "context-memory",
+  "type": "tool",
+  "title": {
+    "en": "agent-memory",
+    "ko": "agent-memory"
+  },
+  "url": "https://github.com/tigerless-labs/agent-memory",
+  "authors": [
+    "Tigerless Labs"
+  ],
+  "tags": [
+    "claude-code",
+    "codex",
+    "long-term-memory",
+    "markdown",
+    "local-first"
+  ],
+  "summary": {
+    "en": "A long-term memory store in plain Markdown that Claude Code, Codex and other command-line agents can share.",
+    "ko": "Claude Code와 Codex를 비롯한 명령줄 에이전트가 함께 쓰는, 마크다운 파일 기반의 장기 기억 저장소입니다."
+  },
+  "status": "read",
+  "last_checked": "2026-12-30",
+  "added": "2026-12-30"
+}

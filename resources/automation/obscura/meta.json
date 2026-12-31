@@ -1,0 +1,27 @@
+{
+  "id": "obscura",
+  "topic": "automation",
+  "type": "tool",
+  "title": {
+    "en": "Obscura",
+    "ko": "Obscura"
+  },
+  "url": "https://github.com/h4ckf0r0day/obscura",
+  "authors": [
+    "h4ckf0r0day"
+  ],
+  "tags": [
+    "headless-browser",
+    "web-scraping",
+    "browser-automation",
+    "mcp",
+    "rust"
+  ],
+  "summary": {
+    "en": "A headless browser engine written in Rust that agents can drive through Playwright, Puppeteer or MCP without Chrome.",
+    "ko": "Chrome 없이 Playwright, Puppeteer, MCP로 에이전트가 조작할 수 있는, Rust로 만든 헤드리스 브라우저 엔진입니다."
+  },
+  "status": "read",
+  "last_checked": "2026-12-30",
+  "added": "2026-12-30"
+}

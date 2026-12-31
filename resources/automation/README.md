@@ -6,4 +6,9 @@
 
 Workflows, scheduled jobs and scripts that run with little or no supervision.
 
-This topic has no resources yet. [Read how to add one](../../CONTRIBUTING.md#add-a-resource).
+There are 2 resources.
+
+| Title | Type | Summary | Tags | Status | Last checked |
+| --- | --- | --- | --- | --- | --- |
+| [Obscura](obscura/README.md) ([source](https://github.com/h4ckf0r0day/obscura)) | Tool | A headless browser engine written in Rust that agents can drive through Playwright, Puppeteer or MCP without Chrome. | `headless-browser`, `web-scraping`, `browser-automation`, `mcp`, `rust` | Read | 2026-12-30 |
+| [Reverse API Engineer](reverse-api-engineer/README.md) ([source](https://github.com/kalil0321/reverse-api-engineer)) | Tool | A command-line tool that watches a website's own requests and has an agent write a reusable API client from them. | `web-scraping`, `api-client`, `browser-automation`, `claude-code`, `codex` | Read | 2026-12-30 |

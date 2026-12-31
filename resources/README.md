@@ -6,18 +6,18 @@
 
 Resources are grouped into the topics below.
 
-There are 0 resources.
+There are 8 resources.
 
 | Topic | What belongs here | Resources |
 | --- | --- | --- |
 | [AI Models](ai-models/README.md) | Language, image, audio and video models, with their capabilities, limits and evaluations. | 0 |
 | [AI Agents](ai-agents/README.md) | Agents that plan and use tools, how they are designed, and how several of them work together. | 0 |
-| [Skills](skills/README.md) | Reusable instructions and procedures that teach an agent to do one kind of work. | 0 |
+| [Skills](skills/README.md) | Reusable instructions and procedures that teach an agent to do one kind of work. | 2 |
 | [Plugins &amp; MCP](plugins-mcp/README.md) | Plugins, connectors and Model Context Protocol servers that link AI to other systems. | 0 |
-| [Context &amp; Memory](context-memory/README.md) | Ways to choose what a model sees and to keep knowledge between sessions. | 0 |
+| [Context &amp; Memory](context-memory/README.md) | Ways to choose what a model sees and to keep knowledge between sessions. | 2 |
 | [Prompt Engineering](prompt-engineering/README.md) | Ways to write, test and improve instructions for models. | 0 |
-| [Development](development/README.md) | Software development practice, including coding with AI, testing, review and architecture. | 0 |
-| [Automation](automation/README.md) | Workflows, scheduled jobs and scripts that run with little or no supervision. | 0 |
+| [Development](development/README.md) | Software development practice, including coding with AI, testing, review and architecture. | 2 |
+| [Automation](automation/README.md) | Workflows, scheduled jobs and scripts that run with little or no supervision. | 2 |
 | [Voice &amp; Audio](voice-audio/README.md) | Speech recognition, speech synthesis, voice interfaces, music and sound. | 0 |
 | [Knowledge Management](knowledge-management/README.md) | Ways to take notes, organize documents and find them again. | 0 |
 | [Research](research/README.md) | Papers, benchmarks, datasets and research methods that do not fit a single other topic. | 0 |

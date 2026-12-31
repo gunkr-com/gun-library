@@ -1,0 +1,27 @@
+{
+  "id": "gemini-demolab",
+  "topic": "skills",
+  "type": "skill",
+  "title": {
+    "en": "Gemini DemoLab",
+    "ko": "Gemini DemoLab"
+  },
+  "url": "https://github.com/google-gemini/demolab",
+  "authors": [
+    "Google Gemini team"
+  ],
+  "tags": [
+    "agent-skills",
+    "frontend",
+    "design",
+    "deep-research",
+    "data-visualization"
+  ],
+  "summary": {
+    "en": "Four agent skills from Google's Gemini team for research, charts, web design and scroll-driven pages.",
+    "ko": "자료 조사, 도표, 웹 디자인, 스크롤 연출을 다루는 Google Gemini 팀의 에이전트 스킬 네 가지입니다."
+  },
+  "status": "read",
+  "last_checked": "2026-12-30",
+  "added": "2026-12-30"
+}

@@ -7,7 +7,7 @@ Gun Library는 AI와 소프트웨어 개발에 참고할 만한 자료를 한 �
 - **찾기:** [주제](#주제)를 고르거나, [묶음](collections/README.ko.md)을 열거나, [명령줄에서 검색](#검색)합니다.
 - **추가하기:** [기여 안내](CONTRIBUTING.ko.md)를 따르거나 [이슈로 제안](https://github.com/gunkr-com/gun-library/issues/new?template=suggest-resource.yml)합니다.
 
-0.1.0 버전은 뼈대만 갖추고 자료 0개로 시작합니다. 지금 몇 개가 있는지는 [자료 목록](resources/README.ko.md)에서 언제든 볼 수 있습니다.
+지금 어떤 자료가 몇 개 있는지는 [자료 목록](resources/README.ko.md)에서 언제든 볼 수 있습니다.
 
 ## 주제
 

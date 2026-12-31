@@ -6,4 +6,9 @@
 
 Software development practice, including coding with AI, testing, review and architecture.
 
-This topic has no resources yet. [Read how to add one](../../CONTRIBUTING.md#add-a-resource).
+There are 2 resources.
+
+| Title | Type | Summary | Tags | Status | Last checked |
+| --- | --- | --- | --- | --- | --- |
+| [Open Code Review](open-code-review/README.md) ([source](https://github.com/alibaba/open-code-review)) | Tool | A code review command from Alibaba in which ordinary code picks the files and rules, and a model judges the changes. | `code-review`, `claude-code`, `codex`, `ci`, `agent-design` | Read | 2026-12-30 |
+| [Transitions.dev](transitions-dev/README.md) ([source](https://github.com/Jakubantalik/transitions.dev)) | Tool | Ready-to-copy interface transitions in CSS and React, with skills that teach a coding agent when and how to use them. | `animation`, `css`, `react`, `frontend`, `agent-skills` | Read | 2026-12-30 |
